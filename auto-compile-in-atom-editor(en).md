@@ -1,5 +1,5 @@
 ### 言語 Language
-[ja](../auto-compile-in-atom-editor(ja)) en
+[ja](auto-compile-in-atom-editor(ja)) en
 -----------
 ## Dependencies
 - installed `build` package

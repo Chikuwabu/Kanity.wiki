@@ -1,3 +1,6 @@
+### 言語 Language
+ja [en](auto-compile-in-atom-editor(en))
+-----------
 ## 前提条件
 - buildがインストールされている
 
